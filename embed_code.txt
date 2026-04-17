@@ -1,0 +1,9 @@
+Video URL:
+https://abdulbadam233.github.io/player/?list=https://raw.githubusercontent.com/abdulbadam233/ecc47d9a7da8c369/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://abdulbadam233.github.io/player/?list=https://raw.githubusercontent.com/abdulbadam233/ecc47d9a7da8c369/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [Forced]): https://user-images.dizzyhost.tech/subtitles/32aa00d498df5d8d0ab82de99feb1300.ass
+  - eng (English [Full]): https://user-images.dizzyhost.tech/subtitles/2a558392e2d650e4e32e44663c8c7a25.ass
